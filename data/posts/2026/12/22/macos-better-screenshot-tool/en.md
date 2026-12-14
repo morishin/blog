@@ -15,9 +15,9 @@ So I built **PrintScreen**, a free, open-source screenshot tool for macOS. I now
 
 https://printscreen.morishin.me/
 
-<video controls muted loop playsinline width="100%" poster="https://printscreen.morishin.me/assets/shots/en/demo-poster.webp">
-  <source src="https://printscreen.morishin.me/assets/shots/en/demo.mp4" type="video/mp4">
-  <source src="https://printscreen.morishin.me/assets/shots/en/demo.webm" type="video/webm">
+<video controls muted loop playsinline width="100%" poster="/assets/macos-better-screenshot-tool/en/demo-poster.webp">
+  <source src="/assets/macos-better-screenshot-tool/en/demo.mp4" type="video/mp4">
+  <source src="/assets/macos-better-screenshot-tool/en/demo.webm" type="video/webm">
 </video>
 
 This shows the flow: press ⌘⇧4, select an area, add boxes, arrows, text, and a mosaic, then save.

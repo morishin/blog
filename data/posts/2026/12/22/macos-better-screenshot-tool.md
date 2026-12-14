@@ -15,9 +15,9 @@ macOSの標準のスクショは便利ですが、保存されるファイルが
 
 https://printscreen.morishin.me/
 
-<video controls muted loop playsinline width="100%" poster="https://printscreen.morishin.me/assets/shots/en/demo-poster.webp">
-  <source src="https://printscreen.morishin.me/assets/shots/en/demo.mp4" type="video/mp4">
-  <source src="https://printscreen.morishin.me/assets/shots/en/demo.webm" type="video/webm">
+<video controls muted loop playsinline width="100%" poster="/assets/macos-better-screenshot-tool/ja/demo-poster.webp">
+  <source src="/assets/macos-better-screenshot-tool/ja/demo.mp4" type="video/mp4">
+  <source src="/assets/macos-better-screenshot-tool/ja/demo.webm" type="video/webm">
 </video>
 
 ⌘⇧4で範囲を選び、枠・矢印・文字・モザイクを入れて保存するまでの流れです。

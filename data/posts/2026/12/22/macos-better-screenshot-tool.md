@@ -74,6 +74,10 @@ iPhoneで撮ったスクショは、時に数メガバイトもあります。Ai
 
 https://github.com/morishin/webp-webm-convert-finder-service
 
+![Finderの右クリックメニューにある「Convert to WebP & WebM」](/posts/2026/12/22/macos-better-screenshot-tool/finder-menu.webp)
+
+右クリックのメニューに「Convert to WebP & WebM」が追加されます。
+
 ---
 
 ## まとめ

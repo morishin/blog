@@ -74,6 +74,10 @@ So before PrintScreen, I made a tool that converts images and videos to WebP or 
 
 https://github.com/morishin/webp-webm-convert-finder-service
 
+![The "Convert to WebP & WebM" item in Finder's right-click menu](/posts/2026/12/22/macos-better-screenshot-tool/finder-menu.webp)
+
+The right-click menu gets a "Convert to WebP & WebM" item.
+
 ---
 
 ## Wrapping up

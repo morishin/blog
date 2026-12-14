@@ -42,7 +42,7 @@ The shortcuts are almost the same as the standard ones.
 - `⌘⇧4`: selection or window
 - `⌘⇧5`: screen recording
 
-After a capture, the editor opens, and you can add frames, arrows, text, and mosaics before saving. Screenshots are saved as WebP, and recordings as WebM.
+After a capture, the editor opens, and you can add frames, arrows, text, and mosaics before saving. By default, screenshots are saved as WebP and recordings as WebM. You can switch to PNG, JPEG, MP4, or MOV.
 
 ---
 

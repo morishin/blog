@@ -9,11 +9,18 @@ keywords:
 
 I take screenshots often, usually to show something to other people.
 
-Screenshots from iOS can sometimes be several megabytes. When one arrives on my Mac via AirDrop, I hesitate to paste it straight into Slack or an issue. macOS screenshots tend to get heavy in the same way, and I felt the small hassle every time I shared one.
+The built-in macOS screenshot tool is handy, but the files it saves can be large, and annotating them means opening another app.
 
-So I built **PrintScreen**, a screenshot tool with the features I wanted, and I now use it in place of the standard shortcuts.
+So I built **PrintScreen**, a free, open-source screenshot tool for macOS. I now use it in place of the standard shortcuts.
 
 https://printscreen.morishin.me/
+
+<video controls muted loop playsinline width="100%" poster="https://printscreen.morishin.me/assets/shots/en/demo-poster.webp">
+  <source src="https://printscreen.morishin.me/assets/shots/en/demo.mp4" type="video/mp4">
+  <source src="https://printscreen.morishin.me/assets/shots/en/demo.webm" type="video/webm">
+</video>
+
+This shows the flow: press ⌘⇧4, select an area, add boxes, arrows, text, and a mosaic, then save.
 
 ---
 
@@ -61,7 +68,9 @@ Before, I would take a screenshot, shrink the file, and then add arrows or mosai
 
 ## Bonus: a Finder tool for converting files
 
-Before PrintScreen, I also made a tool that converts images and videos to WebP or WebM from the Finder's right-click menu. It is useful for making existing files lighter after they are already captured.
+Screenshots from iOS can sometimes be several megabytes. When one arrives on my Mac via AirDrop, I hesitate to paste it straight into Slack or an issue.
+
+So before PrintScreen, I made a tool that converts images and videos to WebP or WebM from Finder's right-click menu. It is useful for making existing files lighter after they are already captured.
 
 https://github.com/morishin/webp-webm-convert-finder-service
 
@@ -69,4 +78,4 @@ https://github.com/morishin/webp-webm-convert-finder-service
 
 ## Wrapping up
 
-Screenshots are something I take many times a day, so even small savings add up. I hope this helps anyone who finds themselves thinking, "This is a bit inconvenient."
+Once you build a small tool you use every day yourself, you can make it real the moment you think, "It would be nice if it worked like this." That is hard to get from a tool someone else made. With AI, small tools like this have become cheap to build. Please build the little tools that make your daily life a bit nicer, and show them off on the internet!

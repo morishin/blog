@@ -9,11 +9,18 @@ keywords:
 
 普段の仕事では、人に伝えるためにスクリーンショットを撮る場面が多いです。
 
-iOSで撮ったスクショは、時に数メガバイトもあります。AirDropでMacに届いたものを、そのままSlackやissueに貼るのは少し気が引けます。macOSのスクショも同じように重くなりがちで、貼るたびに手間を感じていました。
+macOSの標準のスクショは便利ですが、保存されるファイルが重く、撮ったあとに別アプリで注釈を入れる手間もありました。
 
-そこで、欲しい機能を入れたスクショツール **PrintScreen** を作り、標準のショートカットを置き換えて使っています。
+そこで、無料のオープンソースで、macOS用のスクショツール **PrintScreen** を作りました。標準のショートカットを置き換えて使っています。
 
 https://printscreen.morishin.me/
+
+<video controls muted loop playsinline width="100%" poster="https://printscreen.morishin.me/assets/shots/en/demo-poster.webp">
+  <source src="https://printscreen.morishin.me/assets/shots/en/demo.mp4" type="video/mp4">
+  <source src="https://printscreen.morishin.me/assets/shots/en/demo.webm" type="video/webm">
+</video>
+
+⌘⇧4で範囲を選び、枠・矢印・文字・モザイクを入れて保存するまでの流れです。
 
 ---
 
@@ -61,7 +68,9 @@ https://printscreen.morishin.me/
 
 ## おまけ：Finderから変換できるツール
 
-PrintScreenより先に、Finderの右クリックから画像や動画をWebP／WebMに変換できるツールも作っていました。撮ったあとの既存ファイルを軽くしたいときに便利です。
+iPhoneで撮ったスクショは、時に数メガバイトもあります。AirDropでMacに届いたものを、そのままSlackやissueに貼るのは少し気が引けます。
+
+そこで、PrintScreenより先に作っていたのが、Finderの右クリックから画像や動画をWebP／WebMに変換できるツールです。撮ったあとの既存ファイルを軽くしたいときに便利です。
 
 https://github.com/morishin/webp-webm-convert-finder-service
 
@@ -69,4 +78,4 @@ https://github.com/morishin/webp-webm-convert-finder-service
 
 ## まとめ
 
-スクショは毎日何度も使う操作なので、少しの手間を減らすだけでも積み重なると効果があります。同じように「ちょっと不便だな」と感じている方の参考になれば幸いです。
+毎日使う小道具は、自分で作ると「ここがこうなっていたらいいのに」と思った瞬間に、すぐ形にできます。他人が作ったツールでは、この体験はなかなかできません。AIの発達で、そうした小道具を小さなコストで作れるようになりました。ぜひ、みなさんも自分の日常を少し便利にする小道具を作って、インターネットに自慢してください！
